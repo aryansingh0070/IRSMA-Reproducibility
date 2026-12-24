@@ -4,7 +4,7 @@
 
 **Version:** 0.1.0  
 **Target:** Independent academic reviewer access  
-**GitHub:** https://github.com/aryansikarwar/irsma (to be created)
+**GitHub:** https://github.com/aryansingh0070/IRSMA-Reproducibility 
 
 ---
 
@@ -191,7 +191,7 @@ IRSMA-Reproducibility/
 
 ```bash
 # Clone the repository
-git clone https://github.com/aryansikarwar/irsma.git
+git clone https://github.com/aryansingh0070/IRSMA-Reproducibility.git
 cd irsma
 
 # Create virtual environment
@@ -208,7 +208,7 @@ pip install -e .
 ### Option 2: Conda
 
 ```bash
-git clone https://github.com/aryansikarwar/irsma.git
+git clone https://github.com/aryansingh0070/IRSMA-Reproducibility.git
 cd irsma
 
 conda env create -f environment.yml
@@ -475,7 +475,7 @@ If you use this software, please cite:
   author = {Aryan Sikarwar},
   title = {Illumination-Response-Aware Spatial Memory Allocation for Few-Shot Industrial Anomaly Localization Under Distribution Shifts},
   year = {2026},
-  url = {https://github.com/aryansikarwar/irsma},
+  url = {https://github.com/aryansingh0070/IRSMA-Reproducibility},
   version = {0.1.0}
 }
 ```

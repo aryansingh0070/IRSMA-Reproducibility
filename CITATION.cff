@@ -4,10 +4,10 @@ title: "IRSMA: Illumination-Response-Aware Spatial Memory Allocation for Few-Sho
 authors:
   - given-names: Aryan
     family-names: Sikarwar
-repository-code: "https://github.com/aryansikarwar/irsma"
+repository-code: "https://github.com/aryansingh0070/IRSMA-Reproducibility"
 version: "0.1.0"
 date-released: "2026-12-25"
-url: "https://github.com/aryansikarwar/irsma"
+url: "https://github.com/aryansingh0070/IRSMA-Reproducibility"
 keywords:
   - anomaly localization
   - few-shot
